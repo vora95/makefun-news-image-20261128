@@ -10,9 +10,9 @@ import os
 import shutil
 import sys
 
-# Pinned by render 29 Nov 2026: entry.png 297172 bytes.
-EXPECTED_SHA256 = "7d53f5ab71276276ec9279f50f0ee9ec94388ab0f896c5e76f022c63c4b884bd"
-EXPECTED_SIZE = 297172
+# Pinned by render 29 Nov 2026 (v2: date-check wording hardened): entry.png 297815 bytes.
+EXPECTED_SHA256 = "9783c12ea52f6ddcc2837231766d7ff6f0f80be1dda8efbdbc21973c047cf0c2"
+EXPECTED_SIZE = 297815
 
 PNG_MAGIC = b"\x89PNG\r\n\x1a\n"
 
